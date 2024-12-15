@@ -1,0 +1,348 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap");
+
+/* ===================================
+   UNIVERSAL STYLES
+   =================================== */
+body {
+    background-color: #0f172a;
+    /* Dark Background */
+    color: #94a3b8;
+    /* Text color */
+    font-family: "Orbitron", sans-serif;
+    /* Futuristic font */
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===================================
+   GRADIENT CONTAINER
+   =================================== */
+#gradient-container {
+    background: linear-gradient(135deg, #1e293b, #334155 50%, #1e293b);
+    border-radius: 15px;
+    padding: 10px;
+    border: 2px solid #3b82f6;
+    /* box-shadow: 0 0 15px #3b82f6; */
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.7);
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+#gradient-container:hover {
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 30px #3b82f6;
+}
+
+/* Container untuk tabel agar bisa scroll secara horizontal jika tidak muat */
+.cyberpunk-table-container {
+    overflow-x: auto;
+    padding: 1rem;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.5);
+}
+
+/* ===================================
+   TABEL CYBERPUNK
+   =================================== */
+.cyberpunk-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: linear-gradient(135deg, #1e293b, #334155 50%, #1e293b);
+    border: 2px solid #3b82f6;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.7);
+    color: #94a3b8;
+    font-family: "Orbitron", sans-serif;
+    text-align: center;
+}
+
+/* Header Tabel */
+.cyberpunk-table thead tr {
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+    color: #ffffff;
+}
+
+.cyberpunk-table th {
+    padding: 10px 15px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.1rem;
+    border-bottom: 2px solid #3b82f6;
+}
+
+/* Body Tabel */
+.cyberpunk-table tbody tr {
+    transition: background 0.3s ease-in-out;
+}
+
+.cyberpunk-table td {
+    /* padding: 12px 15px; */
+    font-size: 0.9rem;
+    border-bottom: 1px solid rgba(59, 130, 246, 0.5);
+}
+
+/* Hover pada baris tabel */
+.cyberpunk-table tbody tr:hover {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #ffffff;
+    cursor: pointer;
+    box-shadow: 0 0 15px rgba(59, 130, 246, 0.7);
+}
+
+/* Status warna */
+.cyberpunk-table tbody tr td:nth-child(3) {
+    font-weight: bold;
+    color: #facc15;
+}
+
+.cyberpunk-table tbody tr td:nth-child(3):contains("Kosong") {
+    color: #dc2626;
+    /* Merah */
+}
+
+.cyberpunk-table tbody tr td:nth-child(3):contains("Terisi") {
+    color: #16a34a;
+    /* Hijau */
+}
+
+.cyberpunk-table tbody tr td:nth-child(3):contains("Perbaikan") {
+    color: #facc15;
+    /* Kuning */
+}
+
+/* Responsif */
+@media (max-width: 640px) {
+    .cyberpunk-table th,
+    .cyberpunk-table td {
+        font-size: 0.75rem;
+    }
+}
+
+/* Neon Glow Effects */
+.neon-text {
+    text-shadow: 0 0 5px #fff, 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff,
+        0 0 40px #0ff, 0 0 50px #0ff;
+}
+
+.shadow-neon {
+    box-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 20px #0ff, 0 0 30px #0ff;
+}
+
+.shadow-inner-neon {
+    box-shadow: inset 0 0 5px #fff, inset 0 0 10px #0ff, inset 0 0 20px #0ff,
+        inset 0 0 30px #0ff;
+}
+
+/* Animation for Neon Text */
+@keyframes glow {
+    0%,
+    100% {
+        text-shadow: 0 0 5px #fff, 0 0 10px #0ff, 0 0 20px #0ff;
+    }
+
+    50% {
+        text-shadow: 0 0 10px #fff, 0 0 20px #0ff, 0 0 40px #0ff;
+    }
+}
+
+.neon-text-animated {
+    animation: glow 1.5s infinite alternate;
+}
+
+/* ===================================
+   TYPOGRAPHY
+   =================================== */
+h2 {
+    color: #38bdf8;
+}
+
+/* ===================================
+   BUTTONS
+   =================================== */
+/* Universal Button Styles */
+button {
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+}
+
+/* Cancel Button */
+.cyberpunk-btn-danger {
+    padding: 10px 20px;
+    margin: 5px;
+    background: linear-gradient(135deg, #ff3b3b, #c72c2c);
+    color: #ffffff;
+    border: 2px solid #ff6a6a;
+    box-shadow: 0 0 2px #ff3b3b, 0 0 2px #c72c2c;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.cyberpunk-btn-danger:hover {
+    background: linear-gradient(135deg, #c72c2c, #ff3b3b);
+    box-shadow: 0 0 15px #ff6a6a, 0 0 20px #ff3b3b;
+    transform: scale(1.1);
+}
+
+/* Submit Button */
+.cyberpunk-btn-primary {
+    padding: 10px 20px;
+    margin: 5px;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #ffffff;
+    border: 2px solid #3b82f6;
+    box-shadow: 0 0 2px #2563eb, 0 0 2px #1e40af;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+}
+
+.cyberpunk-btn-primary:hover {
+    background: linear-gradient(135deg, #1e40af, #2563eb);
+    box-shadow: 0 0 15px #3b82f6, 0 0 20px #2563eb;
+    transform: scale(1.1);
+}
+
+/* ===================================
+   INPUT FOCUS
+   =================================== */
+.cyberpunk-focus:focus {
+    outline: none;
+    border-color: #7e3ff2;
+    box-shadow: 0 0 10px #c084fc, 0 0 15px #7e3ff2;
+    background-color: #1a1a2e;
+    color: #ffffff;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease,
+        background-color 0.3s ease;
+}
+
+.cyberpunk-focus:not(:focus) {
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+/* ===================================
+   GRID AND CARDS
+   =================================== */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    /* Flexible columns */
+    gap: 0.6rem;
+    /* Spacing between elements */
+    padding: 0.6rem;
+    /* Padding for container */
+}
+
+.room-card {
+    width: 5rem;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+    cursor: pointer;
+    text-align: center;
+    font-size: 1rem;
+    box-shadow: 0 0 10px rgba(59, 130, 246, 0.5);
+    border: 2px solid #3b82f6;
+}
+
+/* Hover Effect for Room Cards */
+.room-card:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px #3b82f6, 0 0 30px #2563eb;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+}
+
+/* Room Status Colors */
+.room-card.bg-red {
+    background: linear-gradient(135deg, #dc2626, #b13d3d);
+}
+
+.room-card.bg-yellow {
+    background: linear-gradient(135deg, #facc15, #857f0e);
+}
+
+.room-card.bg-green {
+    background: linear-gradient(135deg, #16a34a, #064e3b);
+}
+
+/* Text inside Room Card */
+.room-name {
+    color: #ffffff;
+    font-weight: 600;
+    line-height: 1.2;
+    font-size: 0.75rem;
+}
+
+/* Responsiveness */
+@media (min-width: 640px) {
+    .room-card {
+        width: 6rem;
+        height: 6rem;
+        font-size: 0.875rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .room-card {
+        width: 7rem;
+        height: 7rem;
+        font-size: 1rem;
+    }
+}
+
+/* ===================================
+   MODAL STYLES
+   =================================== */
+#popupModal {
+    background-color: rgba(15, 23, 42, 0.95);
+    border: 2px solid #3b82f6;
+    box-shadow: 0 0 20px #3b82f6, 0 0 30px #1d4ed8;
+}
+
+/* ========================
+   CYBERPUNK GLOWING TEXT
+   ======================== */
+.cyberpunk-glitz {
+    font-weight: bold;
+    /* Huruf kapital semua */
+    color: #fff;
+    /* Warna dasar teks */
+    background: linear-gradient(90deg, #ff00ff, #00ffff, #000000, #ff00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: cyberpunk-glow 2s infinite alternate ease-in-out,
+        cyberpunk-shimmer 4s infinite linear;
+    text-shadow: 0 0 5px #fff, 0 0 10px #ff00ff, 0 0 20px #00ffff,
+        0 0 30px #000000;
+}
+
+/* Animasi Glowing */
+@keyframes cyberpunk-glow {
+    0% {
+        text-shadow: 0 0 5px #ff00ff, 0 0 10px #ff00ff, 0 0 20px #00ffff,
+            0 0 30px #ffff00;
+    }
+
+    50% {
+        text-shadow: 0 0 15px #00ffff, 0 0 25px #ffff00, 0 0 35px #ff00ff,
+            0 0 45px #00ffff;
+    }
+
+    100% {
+        text-shadow: 0 0 10px #ffff00, 0 0 20px #ff00ff, 0 0 30px #00ffff,
+            0 0 40px #ffff00;
+    }
+}
+
+/* Animasi Shimmer */
+@keyframes cyberpunk-shimmer {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}
