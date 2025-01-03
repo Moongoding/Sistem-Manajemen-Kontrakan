@@ -57,6 +57,7 @@ class RoomController extends Controller
                 'name' => $request->name,
                 'description' => $request->description,
                 'status' => $request->status,
+                'harga' => $request->harga
             ]);
 
             foreach ($request->prices as $price) {
@@ -70,7 +71,7 @@ class RoomController extends Controller
 
 
         // return redirect()->route('rooms');
-        return redirect()->route('rooms.index')->with('success', 'Berhasil Membuat Data Kamar.');
+        return redirect()->route('rooms')->with('success', 'Berhasil Membuat Data Kamar.');
     }
 
 
