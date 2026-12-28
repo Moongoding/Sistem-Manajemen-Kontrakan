@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Halaman Jatuh Tempo</title>
+  <desc id="desc">Peringatan jatuh tempo H-7, daftar terlambat, dan kandidat auto-release setelah masa tenggang 14 hari.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="900" fill="#f1f5f9"/>
+  <rect width="1440" height="46" fill="#e2e8f0"/>
+  <circle cx="26" cy="23" r="6" fill="#f87171"/>
+  <circle cx="46" cy="23" r="6" fill="#fbbf24"/>
+  <circle cx="66" cy="23" r="6" fill="#34d399"/>
+  <rect x="380" y="12" width="680" height="22" rx="11" fill="#f8fafc"/>
+  <text x="720" y="28" text-anchor="middle" class="sans" font-size="12" fill="#64748b">localhost:8000/pemilik/jatuh-tempo</text>
+
+  <!-- Mini sidebar -->
+  <rect x="0" y="46" width="84" height="854" fill="#0f172a"/>
+  <rect x="24" y="74" width="36" height="36" rx="10" fill="#10b981"/>
+  <path d="M33 96V88l9-5 9 5v8l-9 5z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
+  <circle cx="42" cy="164" r="17" fill="#10b981" fill-opacity="0.18"/>
+  <path d="M35 164l5 5 9-10" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42" cy="222" r="5" fill="#64748b"/>
+  <circle cx="42" cy="270" r="5" fill="#64748b"/>
+  <circle cx="42" cy="318" r="5" fill="#64748b"/>
+  <circle cx="42" cy="366" r="5" fill="#64748b"/>
+  <circle cx="42" cy="414" r="5" fill="#64748b"/>
+  <circle cx="42" cy="462" r="5" fill="#64748b"/>
+  <circle cx="42" cy="790" r="16" fill="#334155"/>
+  <text x="42" y="795" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#e2e8f0">BS</text>
+
+  <!-- Header -->
+  <text x="124" y="116" class="sans" font-size="24" font-weight="700" fill="#0f172a">Jatuh Tempo &amp; Pengingat</text>
+  <text x="124" y="140" class="sans" font-size="13" fill="#64748b">Pantau kamar yang mendekati jatuh tempo dan yang sudah melewati masa tenggang.</text>
+
+  <!-- Summary chips -->
+  <g class="sans">
+    <rect x="124" y="166" width="300" height="86" rx="14" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="144" y="186" width="40" height="40" rx="11" fill="#fff7ed"/>
+    <path d="M164 196v14M164 206h8" stroke="#ea580c" stroke-width="2" stroke-linecap="round"/>
+    <text x="200" y="200" font-size="11" font-weight="600" fill="#64748b">JATUH TEMPO ≤ 7 HARI</text>
+    <text x="200" y="230" font-size="26" font-weight="700" fill="#0f172a">2 kamar</text>
+
+    <rect x="444" y="166" width="300" height="86" rx="14" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="464" y="186" width="40" height="40" rx="11" fill="#fff1f2"/>
+    <path d="M484 203v7M484 214v.5" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round"/>
+    <text x="520" y="200" font-size="11" font-weight="600" fill="#64748b">SUDAH TERLAMBAT</text>
+    <text x="520" y="230" font-size="26" font-weight="700" fill="#0f172a">2 kamar</text>
+
+    <rect x="764" y="166" width="300" height="86" rx="14" fill="#fff" stroke="#e2e8f0"/>
+    <rect x="784" y="186" width="40" height="40" rx="11" fill="#eef2ff"/>
+    <path d="M797 207l7-7 7 7M804 200v13" fill="none" stroke="#4f46e5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="840" y="200" font-size="11" font-weight="600" fill="#64748b">KANDIDAT AUTO-RELEASE</text>
+    <text x="840" y="230" font-size="26" font-weight="700" fill="#0f172a">1 kamar</text>
+
+    <rect x="1084" y="166" width="300" height="86" rx="14" fill="#0f172a"/>
+    <text x="1108" y="200" font-size="11" font-weight="600" fill="#94a3b8">ATURAN SISTEM</text>
+    <text x="1108" y="227" font-size="15" font-weight="700" fill="#f8fafc">Masa tenggang 14 hari</text>
+    <text x="1108" y="244" font-size="10.5" fill="#94a3b8">Dilepas otomatis pada H+15</text>
+  </g>
+
+  <!-- Section: overdue -->
+  <rect x="124" y="280" width="1260" height="180" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <text x="148" y="314" class="sans" font-size="15" font-weight="700" fill="#0f172a">Sudah Terlambat</text>
+  <rect x="1236" y="296" width="122" height="26" rx="8" fill="#fff1f2"/>
+  <text x="1297" y="313" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#be123c">2 kamar</text>
+
+  <rect x="148" y="334" width="588" height="102" rx="12" fill="#fff1f2" stroke="#fecdd3"/>
+  <rect x="168" y="352" width="68" height="24" rx="8" fill="#ffe4e6"/>
+  <text x="202" y="368" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#be123c">A-05</text>
+  <text x="252" y="369" class="sans" font-size="13" font-weight="700" fill="#0f172a">Agus Setiawan</text>
+  <text x="168" y="398" class="sans" font-size="12" fill="#7f1d1d">Jatuh tempo 08 Des 2026 · terlambat 20 hari</text>
+  <rect x="168" y="410" width="360" height="7" rx="3.5" fill="#fecdd3"/>
+  <rect x="168" y="410" width="360" height="7" rx="3.5" fill="#e11d48"/>
+  <rect x="548" y="352" width="168" height="28" rx="9" fill="#4f46e5"/>
+  <text x="632" y="370" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#ffffff">Kandidat Auto-Release</text>
+
+  <rect x="756" y="334" width="604" height="102" rx="12" fill="#fff7ed" stroke="#fed7aa"/>
+  <rect x="776" y="352" width="68" height="24" rx="8" fill="#ffedd5"/>
+  <text x="810" y="368" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#c2410c">A-04</text>
+  <text x="860" y="369" class="sans" font-size="13" font-weight="700" fill="#0f172a">Dewi Lestari</text>
+  <text x="776" y="398" class="sans" font-size="12" fill="#9a3412">Jatuh tempo 23 Des 2026 · terlambat 5 hari · sisa tenggang 9 hari</text>
+  <rect x="776" y="410" width="360" height="7" rx="3.5" fill="#fed7aa"/>
+  <rect x="776" y="410" width="76" height="7" rx="3.5" fill="#f97316"/>
+  <rect x="1156" y="352" width="184" height="28" rx="9" fill="#ffffff" stroke="#fdba74"/>
+  <text x="1248" y="370" text-anchor="middle" class="sans" font-size="11" font-weight="600" fill="#c2410c">Perpanjangan pending</text>
+
+  <!-- Section: due soon -->
+  <rect x="124" y="480" width="1260" height="296" rx="14" fill="#fff" stroke="#e2e8f0"/>
+  <text x="148" y="514" class="sans" font-size="15" font-weight="700" fill="#0f172a">Mendekati Jatuh Tempo (H-7)</text>
+  <text x="400" y="514" class="sans" font-size="12" fill="#94a3b8">Penyewa sudah melihat pengingat di dashboard masing-masing</text>
+
+  <g class="sans">
+    <rect x="148" y="534" width="604" height="106" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="168" y="552" width="68" height="24" rx="8" fill="#ffedd5"/>
+    <text x="202" y="568" text-anchor="middle" font-size="11" font-weight="700" fill="#c2410c">A-03</text>
+    <text x="252" y="569" font-size="13" font-weight="700" fill="#0f172a">Rudi Hartono</text>
+    <text x="168" y="598" font-size="12" fill="#475569">Jatuh tempo 30 Des 2026 · 2 hari lagi</text>
+    <rect x="168" y="612" width="360" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect x="168" y="612" width="42" height="7" rx="3.5" fill="#f97316"/>
+    <rect x="548" y="552" width="184" height="28" rx="9" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="640" y="570" text-anchor="middle" font-size="11" font-weight="600" fill="#b45309">Perpanjangan pending</text>
+
+    <rect x="768" y="534" width="592" height="106" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="788" y="552" width="68" height="24" rx="8" fill="#ffedd5"/>
+    <text x="822" y="568" text-anchor="middle" font-size="11" font-weight="700" fill="#c2410c">A-01</text>
+    <text x="872" y="569" font-size="13" font-weight="700" fill="#0f172a">Andi Pratama</text>
+    <text x="788" y="598" font-size="12" fill="#475569">Jatuh tempo 02 Jan 2027 · 5 hari lagi</text>
+    <rect x="788" y="612" width="360" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect x="788" y="612" width="96" height="7" rx="3.5" fill="#f59e0b"/>
+    <rect x="1160" y="552" width="180" height="28" rx="9" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="1250" y="570" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Belum ada pengajuan</text>
+
+    <rect x="148" y="654" width="604" height="98" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+    <rect x="168" y="672" width="68" height="24" rx="8" fill="#ffedd5"/>
+    <text x="202" y="688" text-anchor="middle" font-size="11" font-weight="700" fill="#c2410c">B-01</text>
+    <text x="252" y="689" font-size="13" font-weight="700" fill="#0f172a">Nabila Putri</text>
+    <text x="168" y="718" font-size="12" fill="#475569">Jatuh tempo 04 Jan 2027 · 7 hari lagi</text>
+    <rect x="168" y="730" width="360" height="7" rx="3.5" fill="#e2e8f0"/>
+    <rect x="168" y="730" width="126" height="7" rx="3.5" fill="#f59e0b"/>
+
+    <rect x="768" y="654" width="592" height="98" rx="12" fill="#ecfdf5" stroke="#a7f3d0"/>
+    <text x="788" y="684" font-size="12" font-weight="700" fill="#047857">Cara kerja auto-release</text>
+    <text x="788" y="704" font-size="11.5" fill="#065f46">Command rooms:auto-release berjalan setiap hari pukul 00:10.</text>
+    <text x="788" y="722" font-size="11.5" fill="#065f46">Kamar dilepas bila tidak ada pembayaran approved sampai H+14;</text>
+    <text x="788" y="740" font-size="11.5" fill="#065f46">pelepasan dicatat di log beserta snapshot penyewa &amp; jatuh tempo.</text>
+  </g>
+</svg>

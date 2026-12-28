@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Dashboard Penyewa</title>
+  <desc id="desc">Dashboard penyewa menampilkan status sewa, sisa hari, pengingat jatuh tempo, dan daftar kamar tersedia.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#064e3b"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1440" height="900" fill="#f1f5f9"/>
+  <rect width="1440" height="46" fill="#e2e8f0"/>
+  <circle cx="26" cy="23" r="6" fill="#f87171"/>
+  <circle cx="46" cy="23" r="6" fill="#fbbf24"/>
+  <circle cx="66" cy="23" r="6" fill="#34d399"/>
+  <rect x="380" y="12" width="680" height="22" rx="11" fill="#f8fafc"/>
+  <text x="720" y="28" text-anchor="middle" class="sans" font-size="12" fill="#64748b">localhost:8000/penyewa/dashboard</text>
+
+  <!-- Top nav for tenant -->
+  <rect x="0" y="46" width="1440" height="64" fill="#ffffff"/>
+  <line x1="0" y1="110" x2="1440" y2="110" stroke="#e2e8f0"/>
+  <rect x="40" y="62" width="32" height="32" rx="9" fill="#059669"/>
+  <path d="M48 83v-8l8-4 8 4v8l-8 4z" fill="none" stroke="#fff" stroke-width="1.7" stroke-linejoin="round"/>
+  <text x="84" y="84" class="sans" font-size="16" font-weight="700" fill="#0f172a">Kontrakan</text>
+  <rect x="520" y="64" width="112" height="30" rx="9" fill="#ecfdf5"/>
+  <text x="576" y="84" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#047857">Dashboard</text>
+  <text x="656" y="84" class="sans" font-size="12.5" fill="#64748b">Pembayaran</text>
+  <text x="760" y="84" class="sans" font-size="12.5" fill="#64748b">Profil</text>
+  <circle cx="1312" cy="78" r="16" fill="#d1fae5"/>
+  <text x="1312" y="83" text-anchor="middle" class="sans" font-size="11.5" font-weight="700" fill="#047857">AP</text>
+  <text x="1338" y="76" class="sans" font-size="12" font-weight="600" fill="#0f172a">Andi Pratama</text>
+  <text x="1338" y="91" class="sans" font-size="10.5" fill="#64748b">Penyewa · A-01</text>
+
+  <!-- Welcome -->
+  <text x="40" y="158" class="sans" font-size="23" font-weight="700" fill="#0f172a">Halo, Andi 👋</text>
+  <text x="40" y="181" class="sans" font-size="13" fill="#64748b">Berikut ringkasan masa sewa dan tagihan Anda.</text>
+
+  <!-- Main tenancy hero card -->
+  <rect x="40" y="204" width="860" height="310" rx="20" fill="url(#hero)"/>
+  <circle cx="850" cy="248" r="120" fill="#ffffff" fill-opacity="0.05"/>
+  <circle cx="780" cy="470" r="160" fill="#ffffff" fill-opacity="0.04"/>
+  <rect x="68" y="228" width="142" height="26" rx="13" fill="#ffffff" fill-opacity="0.14"/>
+  <circle cx="86" cy="241" r="4" fill="#6ee7b7"/>
+  <text x="98" y="246" class="sans" font-size="11" font-weight="600" fill="#a7f3d0">MASA SEWA AKTIF</text>
+  <text x="68" y="296" class="sans" font-size="38" font-weight="700" fill="#ffffff">Kamar A-01</text>
+  <text x="68" y="326" class="sans" font-size="14" fill="#a7f3d0">Lantai 1 · Kamar sudut dekat area parkir</text>
+
+  <rect x="68" y="354" width="236" height="92" rx="14" fill="#ffffff" fill-opacity="0.09"/>
+  <text x="88" y="380" class="sans" font-size="11" fill="#99f6e4">JATUH TEMPO BERIKUTNYA</text>
+  <text x="88" y="408" class="sans" font-size="21" font-weight="700" fill="#ffffff">02 Jan 2027</text>
+  <text x="88" y="430" class="sans" font-size="11.5" fill="#a7f3d0">Periode aktif: 03 Des 2026 – 02 Jan 2027</text>
+
+  <rect x="320" y="354" width="160" height="92" rx="14" fill="#ffffff" fill-opacity="0.09"/>
+  <text x="340" y="380" class="sans" font-size="11" fill="#99f6e4">SISA HARI</text>
+  <text x="340" y="416" class="sans" font-size="35" font-weight="700" fill="#fbbf24">5</text>
+  <text x="378" y="414" class="sans" font-size="12" fill="#fde68a">hari lagi</text>
+
+  <rect x="496" y="354" width="190" height="92" rx="14" fill="#ffffff" fill-opacity="0.09"/>
+  <text x="516" y="380" class="sans" font-size="11" fill="#99f6e4">SEWA BULANAN</text>
+  <text x="516" y="408" class="sans" font-size="21" font-weight="700" fill="#ffffff">Rp750.000</text>
+  <text x="516" y="430" class="sans" font-size="11.5" fill="#a7f3d0">Periode 1 Bulan</text>
+
+  <!-- Warning alert inside card -->
+  <rect x="68" y="462" width="804" height="32" rx="10" fill="#f59e0b" fill-opacity="0.18" stroke="#fbbf24" stroke-opacity="0.45"/>
+  <path d="M84 473l6 10h-12z" fill="none" stroke="#fde68a" stroke-width="1.6" stroke-linejoin="round"/>
+  <text x="98" y="483" class="sans" font-size="11.5" fill="#fef3c7">Masa sewa berakhir dalam 5 hari. Ajukan perpanjangan agar kamar tidak dilepas otomatis.</text>
+  <rect x="1150" y="229" width="250" height="42" rx="12" fill="#f59e0b"/>
+  <text x="1275" y="255" text-anchor="middle" class="sans" font-size="13.5" font-weight="700" fill="#1c1917">Ajukan Pembayaran</text>
+  <text x="1275" y="294" text-anchor="middle" class="sans" font-size="11" fill="#64748b">Belum ada pengajuan pending</text>
+
+  <!-- Side info cards -->
+  <rect x="916" y="204" width="484" height="146" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="940" y="238" class="sans" font-size="14" font-weight="700" fill="#0f172a">Status Pembayaran Terakhir</text>
+  <rect x="940" y="256" width="92" height="24" rx="12" fill="#d1fae5"/>
+  <text x="986" y="272" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#047857">APPROVED</text>
+  <text x="940" y="304" class="sans" font-size="16" font-weight="700" fill="#0f172a">Rp750.000 · 1 Bulan</text>
+  <text x="940" y="326" class="sans" font-size="11.5" fill="#64748b">INV-20261203-00019 · disetujui 03 Des 2026</text>
+
+  <rect x="916" y="368" width="484" height="146" rx="18" fill="#ffffff" stroke="#e2e8f0"/>
+  <text x="940" y="402" class="sans" font-size="14" font-weight="700" fill="#0f172a">Cara Pembayaran Manual</text>
+  <text x="940" y="428" class="sans" font-size="12" fill="#475569">Transfer ke rekening pemilik, lalu unggah bukti transfer.</text>
+  <rect x="940" y="446" width="436" height="50" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="956" y="466" class="sans" font-size="10.5" fill="#64748b">Bank Nusantara · a.n. Budi Santoso</text>
+  <text x="956" y="486" class="sans" font-size="14" font-weight="700" fill="#0f172a">123-00-0987654-3</text>
+  <rect x="1312" y="460" width="50" height="22" rx="7" fill="#ecfdf5"/>
+  <text x="1337" y="475" text-anchor="middle" class="sans" font-size="10.5" font-weight="700" fill="#047857">Salin</text>
+
+  <!-- Available rooms -->
+  <text x="40" y="566" class="sans" font-size="18" font-weight="700" fill="#0f172a">Kamar Tersedia</text>
+  <text x="206" y="566" class="sans" font-size="12" fill="#64748b">Harga per periode sewa · pilih kamar lalu hubungi pemilik untuk penempatan</text>
+
+  <g class="sans">
+    <rect x="40" y="588" width="336" height="270" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="40" y="588" width="336" height="104" rx="16" fill="#d1fae5"/>
+    <rect x="40" y="670" width="336" height="22" fill="#d1fae5"/>
+    <text x="64" y="640" font-size="30" font-weight="700" fill="#065f46">B-02</text>
+    <text x="64" y="664" font-size="11.5" fill="#047857">Lantai 2 · Kamar paling luas</text>
+    <rect x="294" y="608" width="58" height="24" rx="12" fill="#ffffff"/>
+    <text x="323" y="624" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">KOSONG</text>
+    <text x="64" y="720" font-size="11" fill="#64748b">Fasilitas</text>
+    <rect x="64" y="730" width="62" height="20" rx="10" fill="#f1f5f9"/><text x="95" y="744" text-anchor="middle" font-size="10" fill="#475569">Kasur 180</text>
+    <rect x="132" y="730" width="58" height="20" rx="10" fill="#f1f5f9"/><text x="161" y="744" text-anchor="middle" font-size="10" fill="#475569">AC 1 PK</text>
+    <rect x="196" y="730" width="68" height="20" rx="10" fill="#f1f5f9"/><text x="230" y="744" text-anchor="middle" font-size="10" fill="#475569">Water Heater</text>
+    <text x="64" y="782" font-size="11" fill="#64748b">1 Bulan</text><text x="352" y="782" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp1.100.000</text>
+    <text x="64" y="804" font-size="11" fill="#64748b">3 Bulan</text><text x="352" y="804" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp3.200.000</text>
+    <text x="64" y="826" font-size="11" fill="#64748b">6 Bulan</text><text x="352" y="826" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp6.200.000</text>
+    <text x="64" y="846" font-size="11" fill="#64748b">12 Bulan</text><text x="352" y="846" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp11.800.000</text>
+
+    <rect x="392" y="588" width="336" height="270" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="392" y="588" width="336" height="104" rx="16" fill="#e0f2fe"/>
+    <rect x="392" y="670" width="336" height="22" fill="#e0f2fe"/>
+    <text x="416" y="640" font-size="30" font-weight="700" fill="#075985">B-03</text>
+    <text x="416" y="664" font-size="11.5" fill="#0369a1">Lantai 2 · Tenang menghadap taman</text>
+    <rect x="646" y="608" width="58" height="24" rx="12" fill="#ffffff"/>
+    <text x="675" y="624" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">KOSONG</text>
+    <text x="416" y="720" font-size="11" fill="#64748b">Fasilitas</text>
+    <rect x="416" y="730" width="62" height="20" rx="10" fill="#f1f5f9"/><text x="447" y="744" text-anchor="middle" font-size="10" fill="#475569">Kasur 160</text>
+    <rect x="484" y="730" width="52" height="20" rx="10" fill="#f1f5f9"/><text x="510" y="744" text-anchor="middle" font-size="10" fill="#475569">WiFi</text>
+    <rect x="542" y="730" width="62" height="20" rx="10" fill="#f1f5f9"/><text x="573" y="744" text-anchor="middle" font-size="10" fill="#475569">AC 3/4</text>
+    <text x="416" y="782" font-size="11" fill="#64748b">1 Bulan</text><text x="704" y="782" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp1.000.000</text>
+    <text x="416" y="804" font-size="11" fill="#64748b">3 Bulan</text><text x="704" y="804" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp2.900.000</text>
+    <text x="416" y="826" font-size="11" fill="#64748b">6 Bulan</text><text x="704" y="826" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp5.600.000</text>
+    <text x="416" y="846" font-size="11" fill="#64748b">12 Bulan</text><text x="704" y="846" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp11.000.000</text>
+
+    <rect x="744" y="588" width="336" height="270" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+    <rect x="744" y="588" width="336" height="104" rx="16" fill="#ede9fe"/>
+    <rect x="744" y="670" width="336" height="22" fill="#ede9fe"/>
+    <text x="768" y="640" font-size="30" font-weight="700" fill="#5b21b6">B-04</text>
+    <text x="768" y="664" font-size="11.5" fill="#6d28d9">Lantai 2 · Kamar premium dengan balkon</text>
+    <rect x="998" y="608" width="58" height="24" rx="12" fill="#ffffff"/>
+    <text x="1027" y="624" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">KOSONG</text>
+    <text x="768" y="720" font-size="11" fill="#64748b">Fasilitas</text>
+    <rect x="768" y="730" width="62" height="20" rx="10" fill="#f1f5f9"/><text x="799" y="744" text-anchor="middle" font-size="10" fill="#475569">Kasur 180</text>
+    <rect x="836" y="730" width="54" height="20" rx="10" fill="#f1f5f9"/><text x="863" y="744" text-anchor="middle" font-size="10" fill="#475569">Balkon</text>
+    <rect x="896" y="730" width="62" height="20" rx="10" fill="#f1f5f9"/><text x="927" y="744" text-anchor="middle" font-size="10" fill="#475569">AC 1,5 PK</text>
+    <text x="768" y="782" font-size="11" fill="#64748b">1 Bulan</text><text x="1056" y="782" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp1.200.000</text>
+    <text x="768" y="804" font-size="11" fill="#64748b">3 Bulan</text><text x="1056" y="804" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp3.500.000</text>
+    <text x="768" y="826" font-size="11" fill="#64748b">6 Bulan</text><text x="1056" y="826" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp6.800.000</text>
+    <text x="768" y="846" font-size="11" fill="#64748b">12 Bulan</text><text x="1056" y="846" text-anchor="end" font-size="13" font-weight="700" fill="#0f172a">Rp12.900.000</text>
+  </g>
+
+  <!-- Tip card -->
+  <rect x="1096" y="588" width="304" height="270" rx="16" fill="#0f172a"/>
+  <rect x="1120" y="612" width="40" height="40" rx="11" fill="#10b981" fill-opacity="0.22"/>
+  <path d="M1132 632l6 6 10-12" fill="none" stroke="#34d399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="1120" y="682" class="sans" font-size="15" font-weight="700" fill="#ffffff">Sudah punya kamar?</text>
+  <text x="1120" y="706" class="sans" font-size="11.5" fill="#94a3b8">Ajukan perpanjangan kapan saja.</text>
+  <text x="1120" y="723" class="sans" font-size="11.5" fill="#94a3b8">Masa sewa baru otomatis melanjutkan</text>
+  <text x="1120" y="740" class="sans" font-size="11.5" fill="#94a3b8">dari tanggal jatuh tempo sebelumnya.</text>
+  <rect x="1120" y="766" width="256" height="42" rx="11" fill="#10b981"/>
+  <text x="1248" y="792" text-anchor="middle" class="sans" font-size="12.5" font-weight="700" fill="#ffffff">Buka Halaman Pembayaran</text>
+  <text x="1120" y="832" class="sans" font-size="10.5" fill="#64748b">Bukti: JPG, PNG, atau PDF maks. 2 MB</text>
+</svg>

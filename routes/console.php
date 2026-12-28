@@ -1,8 +1,18 @@
 <?php
 
-use Illuminate\Foundation\Inspiring;
-use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\Schedule;
 
-Artisan::command('inspire', function () {
-    $this->comment(Inspiring::quote());
-})->purpose('Display an inspiring quote')->hourly();
+/*
+|--------------------------------------------------------------------------
+| Penjadwalan Tugas (Laravel Scheduler)
+|--------------------------------------------------------------------------
+| Jalankan `php artisan schedule:work` (development) atau cron `schedule:run`
+| setiap menit (production) agar tugas di bawah ini berjalan otomatis.
+*/
+
+// Auto-release kamar: jalan setiap hari. Kamar yang jatuh tempo lebih dari 14 hari
+// tanpa pembayaran disetujui akan dikosongkan dan mapping penyewanya dilepas.
+Schedule::command('rooms:auto-release')
+    ->dailyAt('00:10')
+    ->withoutOverlapping()
+    ->onOneServer();

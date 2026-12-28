@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Verifikasi Transaksi Pemilik</title>
+  <desc id="desc">Daftar transaksi pembayaran dengan modal pratinjau bukti transfer dan tombol setujui atau tolak.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="900" fill="#f1f5f9"/>
+  <rect width="1440" height="46" fill="#e2e8f0"/>
+  <circle cx="26" cy="23" r="6" fill="#f87171"/>
+  <circle cx="46" cy="23" r="6" fill="#fbbf24"/>
+  <circle cx="66" cy="23" r="6" fill="#34d399"/>
+  <rect x="380" y="12" width="680" height="22" rx="11" fill="#f8fafc"/>
+  <text x="720" y="28" text-anchor="middle" class="sans" font-size="12" fill="#64748b">localhost:8000/pemilik/transaksi</text>
+
+  <!-- Dimmed page behind modal -->
+  <rect x="0" y="46" width="1440" height="854" fill="#e2e8f0"/>
+  <text x="80" y="120" class="sans" font-size="24" font-weight="700" fill="#334155">Transaksi</text>
+  <text x="80" y="144" class="sans" font-size="13" fill="#64748b">Verifikasi bukti transfer pembayaran sewa.</text>
+  <rect x="80" y="176" width="1280" height="60" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <g class="sans" font-size="12.5" fill="#94a3b8">
+    <text x="104" y="212">Semua</text>
+    <text x="180" y="212">Pending</text>
+    <text x="270" y="212">Approved</text>
+    <text x="370" y="212">Rejected</text>
+    <text x="1040" y="212">Cari invoice / penyewa / kamar...</text>
+  </g>
+  <rect x="588" y="186" width="90" height="40" rx="9" fill="#f8fafc"/>
+  <rect x="688" y="186" width="96" height="40" rx="9" fill="#f8fafc"/>
+  <rect x="794" y="186" width="106" height="40" rx="9" fill="#f8fafc"/>
+  <rect x="910" y="186" width="100" height="40" rx="9" fill="#f8fafc"/>
+  <rect x="80" y="256" width="1280" height="540" rx="14" fill="#f8fafc" stroke="#cbd5e1"/>
+  <g class="sans" font-size="12" fill="#94a3b8">
+    <text x="104" y="290" font-weight="600">INVOICE</text>
+    <text x="300" y="290" font-weight="600">PENYEWA</text>
+    <text x="510" y="290" font-weight="600">KAMAR</text>
+    <text x="640" y="290" font-weight="600">PERIODE</text>
+    <text x="790" y="290" font-weight="600">NOMINAL</text>
+    <text x="940" y="290" font-weight="600">STATUS</text>
+  </g>
+  <g>
+    <line x1="104" y1="306" x2="1336" y2="306" stroke="#e2e8f0"/>
+    <line x1="104" y1="366" x2="1336" y2="366" stroke="#e2e8f0"/>
+    <line x1="104" y1="426" x2="1336" y2="426" stroke="#e2e8f0"/>
+    <line x1="104" y1="486" x2="1336" y2="486" stroke="#e2e8f0"/>
+    <line x1="104" y1="546" x2="1336" y2="546" stroke="#e2e8f0"/>
+    <line x1="104" y1="606" x2="1336" y2="606" stroke="#e2e8f0"/>
+    <line x1="104" y1="666" x2="1336" y2="666" stroke="#e2e8f0"/>
+  </g>
+  <g class="sans" font-size="12.5" fill="#475569">
+    <text x="104" y="346">INV-20261228-00041</text><text x="300" y="346">Siti Rahmawati</text><text x="510" y="346">A-02</text><text x="640" y="346">3 Bulan</text><text x="790" y="346">Rp2.250.000</text>
+    <rect x="940" y="329" width="86" height="24" rx="12" fill="#fef3c7"/><text x="983" y="345" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">PENDING</text>
+
+    <text x="104" y="406">INV-20261228-00040</text><text x="300" y="406">Rudi Hartono</text><text x="510" y="406">A-03</text><text x="640" y="406">1 Bulan</text><text x="790" y="406">Rp850.000</text>
+    <rect x="940" y="389" width="86" height="24" rx="12" fill="#fef3c7"/><text x="983" y="405" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">PENDING</text>
+
+    <text x="104" y="466">INV-20261228-00039</text><text x="300" y="466">Dewi Lestari</text><text x="510" y="466">A-04</text><text x="640" y="466">1 Bulan</text><text x="790" y="466">Rp900.000</text>
+    <rect x="940" y="449" width="86" height="24" rx="12" fill="#fef3c7"/><text x="983" y="465" text-anchor="middle" font-size="11" font-weight="700" fill="#b45309">PENDING</text>
+
+    <text x="104" y="526">INV-20261120-00031</text><text x="300" y="526">Andi Pratama</text><text x="510" y="526">A-01</text><text x="640" y="526">1 Bulan</text><text x="790" y="526">Rp750.000</text>
+    <rect x="940" y="509" width="86" height="24" rx="12" fill="#d1fae5"/><text x="983" y="525" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">APPROVED</text>
+
+    <text x="104" y="586">INV-20261118-00028</text><text x="300" y="586">Agus Setiawan</text><text x="510" y="586">A-05</text><text x="640" y="586">1 Bulan</text><text x="790" y="586">Rp800.000</text>
+    <rect x="940" y="569" width="86" height="24" rx="12" fill="#ffe4e6"/><text x="983" y="585" text-anchor="middle" font-size="11" font-weight="700" fill="#be123c">REJECTED</text>
+
+    <text x="104" y="646">INV-20261101-00022</text><text x="300" y="646">Nabila Putri</text><text x="510" y="646">B-01</text><text x="640" y="646">12 Bulan</text><text x="790" y="646">Rp10.200.000</text>
+    <rect x="940" y="629" width="86" height="24" rx="12" fill="#d1fae5"/><text x="983" y="645" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">APPROVED</text>
+  </g>
+
+  <!-- Overlay -->
+  <rect x="0" y="46" width="1440" height="854" fill="#0f172a" fill-opacity="0.55"/>
+
+  <!-- Modal -->
+  <rect x="420" y="96" width="600" height="744" rx="20" fill="#ffffff"/>
+  <text x="452" y="142" class="sans" font-size="18" font-weight="700" fill="#0f172a">Verifikasi Pembayaran</text>
+  <text x="452" y="162" class="sans" font-size="12" fill="#64748b">INV-20261228-00041 · Siti Rahmawati</text>
+  <circle cx="984" cy="132" r="16" fill="#f1f5f9"/>
+  <path d="M979 127l10 10M989 127l-10 10" stroke="#64748b" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Proof preview (fake transfer receipt) -->
+  <rect x="452" y="180" width="536" height="330" rx="14" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="560" y="202" width="320" height="286" rx="12" fill="#ffffff" stroke="#cbd5e1"/>
+  <rect x="560" y="202" width="320" height="46" rx="12" fill="#0f766e"/>
+  <rect x="560" y="236" width="320" height="12" fill="#0f766e"/>
+  <text x="580" y="231" class="sans" font-size="13" font-weight="700" fill="#ffffff">BUKTI TRANSFER</text>
+  <text x="860" y="230" text-anchor="end" class="sans" font-size="10.5" fill="#99f6e4">Bank Nusantara</text>
+  <g class="sans" fill="#475569">
+    <text x="580" y="278" font-size="10.5">Penerima</text>
+    <text x="580" y="295" font-size="12.5" font-weight="700" fill="#0f172a">Budi Santoso</text>
+    <text x="580" y="332" font-size="10.5">Pengirim</text>
+    <text x="580" y="349" font-size="12.5" font-weight="700" fill="#0f172a">Siti Rahmawati</text>
+    <text x="580" y="386" font-size="10.5">Nominal</text>
+    <text x="580" y="409" font-size="19" font-weight="700" fill="#059669">Rp2.250.000</text>
+    <text x="580" y="444" font-size="10.5">Berita</text>
+    <text x="580" y="460" font-size="11.5">Sewa Kamar A-02 · 3 Bulan</text>
+    <text x="580" y="476" font-size="11.5">INV-20261228-00041</text>
+  </g>
+  <line x1="580" y1="406" x2="860" y2="406" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+
+  <!-- Detail summary -->
+  <rect x="452" y="524" width="256" height="86" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="468" y="548" class="sans" font-size="10.5" fill="#64748b">KAMAR &amp; PERIODE</text>
+  <text x="468" y="570" class="sans" font-size="14" font-weight="700" fill="#0f172a">A-02 · 3 Bulan</text>
+  <text x="468" y="592" class="sans" font-size="11.5" fill="#64748b">Rp2.250.000 · bukti PDF</text>
+
+  <rect x="732" y="524" width="256" height="86" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="748" y="548" class="sans" font-size="10.5" fill="#64748b">MASA SEWA BARU</text>
+  <text x="748" y="570" class="sans" font-size="14" font-weight="700" fill="#0f172a">Hitung saat disetujui</text>
+  <text x="748" y="592" class="sans" font-size="11.5" fill="#64748b">Terverifikasi oleh Budi Santoso</text>
+
+  <!-- Reject reason -->
+  <text x="452" y="642" class="sans" font-size="12" font-weight="600" fill="#334155">Alasan penolakan (wajib jika ditolak)</text>
+  <rect x="452" y="654" width="536" height="58" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+  <text x="466" y="678" class="sans" font-size="12" fill="#94a3b8">Contoh: Nominal transfer kurang Rp50.000 dari harga sewa.</text>
+  <text x="466" y="698" class="sans" font-size="11" fill="#94a3b8">Minimal 5 karakter, maksimal 500 karakter.</text>
+
+  <!-- Buttons -->
+  <rect x="452" y="738" width="256" height="50" rx="12" fill="#059669"/>
+  <path d="M484 763l6 6 12-13" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="514" y="769" class="sans" font-size="14" font-weight="700" fill="#ffffff">Setujui &amp; Aktifkan Kamar</text>
+
+  <rect x="732" y="738" width="256" height="50" rx="12" fill="#ffffff" stroke="#fda4af"/>
+  <path d="M764 754l14 14M778 754l-14 14" stroke="#e11d48" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="794" y="769" class="sans" font-size="14" font-weight="700" fill="#be123c">Tolak Pembayaran</text>
+</svg>

@@ -2,20 +2,18 @@
 
 namespace App\Http\Controllers;
 
-use App\Models\Price;
-use App\Models\User;
-use App\Models\Room;
-use App\Models\Transaction;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
 
 class DashboardController extends Controller
 {
-    public function index()
+    /**
+     * Pintu masuk setelah login: arahkan sesuai role.
+     */
+    public function index(Request $request): RedirectResponse
     {
-        // Ambil data dari semua tabel
-        $users = User::all();
-        $rooms = Room::all();
-        // $kris = Price::all();
-        $transactions = Transaction::with(['user', 'room'])->get();
-        return view('dashboard', compact('users', 'rooms', 'transactions'));
+        return $request->user()->isPemilik()
+            ? redirect()->route('pemilik.dashboard')
+            : redirect()->route('penyewa.dashboard');
     }
 }

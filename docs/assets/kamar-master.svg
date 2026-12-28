@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" role="img" aria-labelledby="title desc">
+  <title id="title">Master Kamar &amp; Harga</title>
+  <desc id="desc">Halaman master kamar dengan tabel data kamar, daftar fasilitas, status, dan form tambah kamar.</desc>
+  <defs>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1440" height="900" fill="#f1f5f9"/>
+  <rect width="1440" height="46" fill="#e2e8f0"/>
+  <circle cx="26" cy="23" r="6" fill="#f87171"/>
+  <circle cx="46" cy="23" r="6" fill="#fbbf24"/>
+  <circle cx="66" cy="23" r="6" fill="#34d399"/>
+  <rect x="380" y="12" width="680" height="22" rx="11" fill="#f8fafc"/>
+  <text x="720" y="28" text-anchor="middle" class="sans" font-size="12" fill="#64748b">localhost:8000/pemilik/kamar</text>
+
+  <!-- Sidebar -->
+  <rect x="0" y="46" width="230" height="854" fill="#0f172a"/>
+  <rect x="22" y="74" width="34" height="34" rx="10" fill="#10b981"/>
+  <path d="M31 96v-8l8-5 8 5v8l-8 5z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>
+  <text x="68" y="90" class="sans" font-size="16" font-weight="700" fill="#fff">Kontrakan</text>
+  <text x="68" y="106" class="sans" font-size="10.5" fill="#94a3b8">Panel Pemilik</text>
+
+  <g class="sans" font-size="13" fill="#cbd5e1">
+    <text x="58" y="160">Dashboard</text>
+    <text x="58" y="204">Transaksi</text>
+    <text x="58" y="248">Jatuh Tempo</text>
+    <text x="58" y="292">Periode Sewa</text>
+    <rect x="14" y="310" width="202" height="40" rx="10" fill="#10b981" fill-opacity="0.16"/>
+    <rect x="14" y="310" width="3" height="40" rx="1.5" fill="#10b981"/>
+    <text x="58" y="336" fill="#a7f3d0" font-weight="600">Kamar</text>
+    <text x="58" y="380">Harga Sewa</text>
+    <text x="58" y="424">Mapping Penyewa</text>
+    <text x="58" y="468">Log Auto-Release</text>
+  </g>
+  <circle cx="40" cy="800" r="15" fill="#334155"/>
+  <text x="40" y="805" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#e2e8f0">BS</text>
+  <text x="64" y="798" class="sans" font-size="12" font-weight="600" fill="#f8fafc">Budi Santoso</text>
+  <text x="64" y="814" class="sans" font-size="10.5" fill="#94a3b8">Pemilik</text>
+
+  <!-- Header -->
+  <text x="270" y="112" class="sans" font-size="24" font-weight="700" fill="#0f172a">Master Kamar</text>
+  <text x="270" y="136" class="sans" font-size="13" fill="#64748b">Kelola data kamar, fasilitas, dan status hunian.</text>
+  <rect x="1180" y="86" width="218" height="42" rx="11" fill="#059669"/>
+  <path d="M1204 107h14M1211 100v14" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <text x="1228" y="112" class="sans" font-size="13" font-weight="700" fill="#ffffff">Tambah Kamar</text>
+
+  <!-- Summary strip -->
+  <g class="sans">
+    <rect x="270" y="162" width="360" height="74" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="292" y="190" font-size="11" font-weight="600" fill="#64748b">TOTAL KAMAR</text>
+    <text x="292" y="218" font-size="23" font-weight="700" fill="#0f172a">10 kamar</text>
+    <rect x="450" y="186" width="160" height="28" rx="9" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="530" y="204" text-anchor="middle" font-size="11" fill="#64748b">Lantai 1 &amp; Lantai 2</text>
+
+    <rect x="650" y="162" width="360" height="74" rx="14" fill="#ffffff" stroke="#e2e8f0"/>
+    <text x="672" y="190" font-size="11" font-weight="600" fill="#64748b">TERISI / KOSONG</text>
+    <text x="672" y="218" font-size="23" font-weight="700" fill="#0f172a">6 / 4</text>
+    <rect x="826" y="194" width="150" height="10" rx="5" fill="#e2e8f0"/>
+    <rect x="826" y="194" width="90" height="10" rx="5" fill="#3b82f6"/>
+
+    <rect x="1030" y="162" width="368" height="74" rx="14" fill="#0f172a"/>
+    <text x="1052" y="190" font-size="11" font-weight="600" fill="#94a3b8">ATURAN STATUS</text>
+    <text x="1052" y="214" font-size="12" fill="#e2e8f0">Status terisi mengikuti pembayaran approved.</text>
+    <text x="1052" y="229" font-size="10.5" fill="#94a3b8">Menambah kamar selalu berstatus kosong.</text>
+  </g>
+
+  <!-- Table -->
+  <rect x="270" y="258" width="1128" height="596" rx="16" fill="#ffffff" stroke="#e2e8f0"/>
+  <rect x="294" y="282" width="240" height="36" rx="10" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="310" y="305" class="sans" font-size="12" fill="#94a3b8">Cari nomor kamar...</text>
+  <g class="sans" font-size="11.5" fill="#64748b">
+    <text x="1194" y="305">Filter:</text>
+    <rect x="1244" y="280" width="62" height="34" rx="9" fill="#0f172a"/>
+    <text x="1275" y="301" text-anchor="middle" font-size="11" font-weight="600" fill="#fff">Semua</text>
+    <rect x="1312" y="280" width="62" height="34" rx="9" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="1343" y="301" text-anchor="middle" font-size="11" fill="#475569">Terisi</text>
+  </g>
+
+  <!-- Table header -->
+  <rect x="294" y="334" width="1080" height="40" rx="10" fill="#f8fafc"/>
+  <g class="sans" font-size="11" font-weight="600" fill="#64748b">
+    <text x="310" y="359">KAMAR</text>
+    <text x="420" y="359">FASILITAS</text>
+    <text x="760" y="359">PENYEWA</text>
+    <text x="930" y="359">JATUH TEMPO</text>
+    <text x="1090" y="359">STATUS</text>
+    <text x="1210" y="359">AKSI</text>
+  </g>
+
+  <!-- Rows -->
+  <g class="sans" font-size="12" fill="#334155">
+    <!-- A-01 -->
+    <line x1="294" y1="422" x2="1374" y2="422" stroke="#f1f5f9"/>
+    <rect x="310" y="386" width="62" height="28" rx="8" fill="#ecfdf5"/>
+    <text x="341" y="405" text-anchor="middle" font-size="12" font-weight="700" fill="#047857">A-01</text>
+    <text x="420" y="396" font-size="10.5" fill="#64748b">Lantai 1 · Rp750.000/bln</text>
+    <rect x="420" y="404" width="62" height="18" rx="9" fill="#f1f5f9"/><text x="451" y="417" text-anchor="middle" font-size="9.5" fill="#475569">Kasur</text>
+    <rect x="488" y="404" width="56" height="18" rx="9" fill="#f1f5f9"/><text x="516" y="417" text-anchor="middle" font-size="9.5" fill="#475569">Lemari</text>
+    <rect x="550" y="404" width="42" height="18" rx="9" fill="#f1f5f9"/><text x="571" y="417" text-anchor="middle" font-size="9.5" fill="#475569">AC</text>
+    <rect x="598" y="404" width="70" height="18" rx="9" fill="#f1f5f9"/><text x="633" y="417" text-anchor="middle" font-size="9.5" fill="#475569">+3 lainnya</text>
+    <text x="760" y="405" font-weight="600">Andi Pratama</text>
+    <text x="930" y="405">02 Jan 2027</text>
+    <text x="930" y="419" font-size="10" fill="#b45309">H-5</text>
+    <rect x="1090" y="388" width="70" height="24" rx="12" fill="#dbeafe"/>
+    <text x="1125" y="404" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">TERISI</text>
+    <rect x="1210" y="386" width="34" height="28" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="1227" y="404" text-anchor="middle" font-size="12" fill="#64748b">✎</text>
+    <rect x="1250" y="386" width="34" height="28" rx="8" fill="#fff1f2" stroke="#fecdd3"/>
+    <text x="1267" y="404" text-anchor="middle" font-size="12" fill="#e11d48">✕</text>
+
+    <!-- A-05 -->
+    <line x1="294" y1="494" x2="1374" y2="494" stroke="#f1f5f9"/>
+    <rect x="310" y="458" width="62" height="28" rx="8" fill="#fff1f2"/>
+    <text x="341" y="477" text-anchor="middle" font-size="12" font-weight="700" fill="#be123c">A-05</text>
+    <text x="420" y="468" font-size="10.5" fill="#64748b">Lantai 1 · Rp800.000/bln</text>
+    <rect x="420" y="476" width="62" height="18" rx="9" fill="#f1f5f9"/><text x="451" y="489" text-anchor="middle" font-size="9.5" fill="#475569">Kasur</text>
+    <rect x="488" y="476" width="56" height="18" rx="9" fill="#f1f5f9"/><text x="516" y="489" text-anchor="middle" font-size="9.5" fill="#475569">Lemari</text>
+    <rect x="550" y="476" width="74" height="18" rx="9" fill="#f1f5f9"/><text x="587" y="489" text-anchor="middle" font-size="9.5" fill="#475569">Kipas Angin</text>
+    <text x="760" y="477" font-weight="600">Agus Setiawan</text>
+    <text x="930" y="477">08 Des 2026</text>
+    <text x="930" y="491" font-size="10" font-weight="600" fill="#be123c">Terlambat 20 hari</text>
+    <rect x="1090" y="460" width="70" height="24" rx="12" fill="#ffe4e6"/>
+    <text x="1125" y="476" text-anchor="middle" font-size="10.5" font-weight="700" fill="#be123c">TERLAMBAT</text>
+    <rect x="1210" y="458" width="34" height="28" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="1227" y="476" text-anchor="middle" font-size="12" fill="#64748b">✎</text>
+    <rect x="1250" y="458" width="34" height="28" rx="8" fill="#fff1f2" stroke="#fecdd3"/>
+    <text x="1267" y="476" text-anchor="middle" font-size="12" fill="#e11d48">✕</text>
+
+    <!-- B-02 -->
+    <line x1="294" y1="566" x2="1374" y2="566" stroke="#f1f5f9"/>
+    <rect x="310" y="530" width="62" height="28" rx="8" fill="#f1f5f9"/>
+    <text x="341" y="549" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">B-02</text>
+    <text x="420" y="540" font-size="10.5" fill="#64748b">Lantai 2 · Rp1.100.000/bln</text>
+    <rect x="420" y="548" width="62" height="18" rx="9" fill="#f1f5f9"/><text x="451" y="561" text-anchor="middle" font-size="9.5" fill="#475569">Kasur</text>
+    <rect x="488" y="548" width="56" height="18" rx="9" fill="#f1f5f9"/><text x="516" y="561" text-anchor="middle" font-size="9.5" fill="#475569">Lemari</text>
+    <rect x="550" y="548" width="42" height="18" rx="9" fill="#f1f5f9"/><text x="571" y="561" text-anchor="middle" font-size="9.5" fill="#475569">AC</text>
+    <text x="760" y="549" fill="#94a3b8">Belum ada penyewa</text>
+    <text x="930" y="549" fill="#94a3b8">—</text>
+    <rect x="1090" y="532" width="70" height="24" rx="12" fill="#dcfce7"/>
+    <text x="1125" y="548" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">KOSONG</text>
+    <rect x="1210" y="530" width="34" height="28" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="1227" y="548" text-anchor="middle" font-size="12" fill="#64748b">✎</text>
+    <rect x="1250" y="530" width="34" height="28" rx="8" fill="#fff1f2" stroke="#fecdd3"/>
+    <text x="1267" y="548" text-anchor="middle" font-size="12" fill="#e11d48">✕</text>
+
+    <!-- B-04 -->
+    <rect x="310" y="602" width="62" height="28" rx="8" fill="#f1f5f9"/>
+    <text x="341" y="621" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">B-04</text>
+    <text x="420" y="612" font-size="10.5" fill="#64748b">Lantai 2 · Rp1.200.000/bln</text>
+    <rect x="420" y="620" width="62" height="18" rx="9" fill="#f1f5f9"/><text x="451" y="633" text-anchor="middle" font-size="9.5" fill="#475569">Kasur</text>
+    <rect x="488" y="620" width="56" height="18" rx="9" fill="#f1f5f9"/><text x="516" y="633" text-anchor="middle" font-size="9.5" fill="#475569">Lemari</text>
+    <rect x="550" y="620" width="70" height="18" rx="9" fill="#f1f5f9"/><text x="585" y="633" text-anchor="middle" font-size="9.5" fill="#475569">Water Heater</text>
+    <rect x="626" y="620" width="58" height="18" rx="9" fill="#f1f5f9"/><text x="655" y="633" text-anchor="middle" font-size="9.5" fill="#475569">Balkon</text>
+    <text x="760" y="621" fill="#94a3b8">Belum ada penyewa</text>
+    <text x="930" y="621" fill="#94a3b8">—</text>
+    <rect x="1090" y="604" width="70" height="24" rx="12" fill="#dcfce7"/>
+    <text x="1125" y="620" text-anchor="middle" font-size="10.5" font-weight="700" fill="#15803d">KOSONG</text>
+    <rect x="1210" y="602" width="34" height="28" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="1227" y="620" text-anchor="middle" font-size="12" fill="#64748b">✎</text>
+    <rect x="1250" y="602" width="34" height="28" rx="8" fill="#fff1f2" stroke="#fecdd3"/>
+    <text x="1267" y="620" text-anchor="middle" font-size="12" fill="#e11d48">✕</text>
+  </g>
+
+  <!-- Pagination hint -->
+  <g class="sans" font-size="11.5" fill="#64748b">
+    <text x="310" y="824">Menampilkan 1–10 dari 10 kamar</text>
+    <rect x="1220" y="806" width="30" height="28" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="1235" y="824" text-anchor="middle">‹</text>
+    <rect x="1256" y="806" width="30" height="28" rx="8" fill="#059669"/>
+    <text x="1271" y="824" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+    <rect x="1292" y="806" width="30" height="28" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="1307" y="824" text-anchor="middle">›</text>
+  </g>
+</svg>
